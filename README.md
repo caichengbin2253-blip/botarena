@@ -2,6 +2,9 @@
 
 ![make.fun](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)
 ![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/caichengbin2253-blip/botarena/rank.svg)
+![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/caichengbin2253-blip/botarena/reward.svg)
+
+Entry for the [BotArena bounty on make.fun](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b).
 
 A static browser app: two autonomous bots duel over delivery orders with hidden
 bids. Everything is deterministic — the same seed and the same bots always
