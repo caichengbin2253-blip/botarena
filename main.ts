@@ -63,7 +63,8 @@ const dossier = {
   determinism:
     "Orders and bot randomness derive from the seed via mulberry32. Same seed + same bots = identical duel log; " +
     "the arena and replay screens show the seed and a short hash of the log.",
-  files: { game: gameFiles, screenshots: shotFiles },
+  entrypoint: "game/index.html",
+  files: { game: [...gameFiles].sort(), screenshots: [...shotFiles].sort() },
   license: "MIT",
 };
 
