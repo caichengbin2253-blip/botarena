@@ -1,5 +1,8 @@
 # BotArena — a replayable duel arena for autonomous bots
 
+![make.fun](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)
+![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/caichengbin2253-blip/botarena/rank.svg)
+
 A static browser app: two autonomous bots duel over delivery orders with hidden
 bids. Everything is deterministic — the same seed and the same bots always
 produce the identical duel log, identified by a short hash shown on screen.
