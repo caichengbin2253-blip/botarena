@@ -32,6 +32,8 @@ function copyTree(src, dst) {
 
 const gameFiles = copyTree(join(botDir, "game"), join(outDir, "game"));
 const shotFiles = copyTree(join(botDir, "screenshots"), join(outDir, "screenshots"));
+if (gameFiles.length === 0) console.warn("BotArena: WARNING game/ is empty or missing");
+if (shotFiles.length < 3) console.warn("BotArena: WARNING fewer than 3 screenshots copied (" + shotFiles.length + ")");
 
 const dossier = {
   app: "BotArena",
